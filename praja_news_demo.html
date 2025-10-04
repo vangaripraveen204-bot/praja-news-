@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ప్రజా న్యూస్ — Demo</title>
+<style>
+  body { font-family: 'Mandali', sans-serif; background:#f8fafc; margin:0; padding:0; }
+  header { background:#4F8FD4; color:white; padding:15px; text-align:center; }
+  header img { height:50px; vertical-align:middle; margin-right:10px; }
+  nav { display:flex; justify-content:space-around; background:#0F172A; color:white; padding:10px 0; }
+  nav a { color:white; text-decoration:none; font-weight:bold; }
+  .feed { padding:10px; }
+  .news-card { background:white; padding:10px; margin-bottom:10px; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+  .news-card img { max-width:100%; border-radius:5px; }
+  .btn { background:#F59E0B; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer; }
+  .form-group { margin-bottom:10px; }
+  label { display:block; font-weight:bold; margin-bottom:3px; }
+  input, textarea, select { width:100%; padding:8px; border:1px solid #ccc; border-radius:5px; }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="ప్రజా న్యూస్ Logo"> 
+  <span>ప్రజా న్యూస్ — ప్రజా శీర్షిక</span>
+</header>
+
+<nav>
+  <a href="#home">హోమ్</a>
+  <a href="#submit">సబ్మిట్</a>
+  <a href="#entertainment">ఎంటర్టైన్‌మెంట్</a>
+  <a href="#admin">అడ్మిన్</a>
+</nav>
+
+<section id="home" class="feed">
+  <h2>తాజా వార్తలు</h2>
+  <div class="news-card">
+    <h3>గ్రామ పంచాయతీ లో శుభ్రత కార్యక్రమం</h3>
+    <small>రవి కుమార్ | 04-10-2025</small>
+    <img src="image1.jpg" alt="News Image">
+    <p>గ్రామంలో పంచాయతీ ఆధ్వర్యంలో శుభ్రత కార్యక్రమం జరిగింది...</p>
+    <button class="btn">మరింత చదవండి</button>
+  </div>
+
+  <div class="news-card">
+    <h3>విద్యార్థులకు ఉచిత పుస్తకాలు పంపిణీ</h3>
+    <small>లక్ష్మి | 04-10-2025</small>
+    <img src="image2.jpg" alt="News Image">
+    <p>పాఠశాల విద్యార్థులకు పుస్తకాలు పంపిణీ చేశారు...</p>
+    <button class="btn">మరింత చదవండి</button>
+  </div>
+</section>
+
+<section id="submit" class="feed">
+  <h2>వార్త సబ్మిట్ చేయండి</h2>
+  <form>
+    <div class="form-group">
+      <label>శీర్షిక</label>
+      <input type="text" placeholder="వార్త శీర్షిక">
+    </div>
+    <div class="form-group">
+      <label>కేటగిరీ</label>
+      <select>
+        <option>స్థానిక వార్తలు</option>
+        <option>క్రైమ్</option>
+        <option>ఎంటర్టైన్‌మెంట్</option>
+        <option>క్రీడలు</option>
+        <option>విద్య</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>వివరణ</label>
+      <textarea rows="4" placeholder="వివరణను ఇక్కడ రాయండి"></textarea>
+    </div>
+    <div class="form-group">
+      <label>చిత్రాలు (URL)</label>
+      <input type="text" placeholder="Image URL">
+    </div>
+    <div class="form-group">
+      <label>వీడియో (URL)</label>
+      <input type="text" placeholder="Video URL">
+    </div>
+    <div class="form-group">
+      <label>రిపోర్టర్ పేరు చూపించాలా?</label>
+      <select>
+        <option>అవును</option>
+        <option>అవును, అడిగినప్పుడు మాత్రమే</option>
+        <option>కాదు</option>
+      </select>
+    </div>
+    <button type="submit" class="btn">Send for Review</button>
+  </form>
+</section>
+
+<section id="entertainment" class="feed">
+  <h2>చిన్న ఎంటర్టైన్‌మెంట్ వీడియోలు</h2>
+  <div class="news-card">
+    <h3>కామెడీ షార్ట్</h3>
+    <video controls width="100%">
+      <source src="video1.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="news-card">
+    <h3>చిన్న వినోద వీడియో</h3>
+    <video controls width="100%">
+      <source src="video2.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<section id="admin" class="feed">
+  <h2>అడ్మిన్ డ్యాష్‌బోర్డ్</h2>
+  <div class="news-card">
+    <h3>Pending: గ్రామ పంచాయతీ లో శుభ్రత కార్యక్రమం</h3>
+    <button class="btn">Approve</button>
+    <button class="btn" style="background:#dc2626;">Reject</button>
+    <label>
+      <input type="checkbox"> Show Reporter Name
+    </label>
+  </div>
+</section>
+
+</body>
+</html>
